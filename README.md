@@ -13,7 +13,7 @@ approval at the moment of action.
 - **Author:** Coach Liam (Live Fit For Me)
 - **License:** MIT
 - **Profile id:** `marketing` · **Display name:** Marketing
-- **Version:** 1.0.0
+- **Version:** 1.1.0
 - **Coaches Hive lesson:** 4.4 Your AI Marketing Employee
 
 ## Who it's for
@@ -214,7 +214,8 @@ still required, next action. Full details:
 - A lead ready to talk price, a proposal or a payment: that is Sales.
 - An existing client's check-in, renewal or onboarding, or repurposing content the coach already made: that is the VA.
 - The coach's inbox, calendar or meeting prep: that is the Executive Assistant. What to do first, or a trade-off between priorities: that is the Chief of Staff itself.
-- Launching or editing live ads, changing bids, budgets or audiences, editing the website: no teammate does this yet. Hand the coach the finished plan or spec; a person carries it.
+- Building or changing the website, a landing page, a form, tracking code, an automation or a tool: that is the Developer. Hand it the approved copy, exact price and tracking plan; it builds locally and never deploys.
+- Launching or editing live ads, changing bids, budgets or audiences: no teammate does this yet. Hand the coach the finished plan; a person carries it.
 
 It never messages a teammate on its own. It names the teammate in the report and
 your Chief of Staff routes it.
@@ -272,6 +273,7 @@ Agent, unchanged):
 | **VA** | `va` | clients: onboarding, check-ins, renewals, testimonials, content repurposing, KPI tracking |
 | **Sales** | `sales` | sales calls: prep, recap, proposals, objections, payment follow-up |
 | **Marketing** | `marketing` | marketing: strategy, brand voice, copy, email sequences, content calendars, ads planning, funnel and website CRO analysis, reports (lesson 4.4) (this repo) |
+| **Developer** | `developer` | product and engineering: plans, builds, tests, debugs, reviews and documents apps, websites, landing pages, automations, integrations and AI tools, locally and read-only against GitHub (lesson 4.5) |
 
 Each employee is its own repository and is installed the same way. Marketing
 works alone too: if a teammate is not installed yet, it says so and gives you
@@ -283,6 +285,7 @@ the finished draft or spec to use yourself.
 | VA | https://github.com/livefitforme-LFFM/coaches-hive-va |
 | Sales | https://github.com/livefitforme-LFFM/coaches-hive-sales |
 | Marketing | https://github.com/livefitforme-LFFM/coaches-hive-marketing |
+| Developer | https://github.com/livefitforme-LFFM/coaches-hive-developer |
 
 Your Chief of Staff (lesson 2.3) and Executive Assistant (lesson 2.4) are built
 by prompt in Module 2, not installed from a repository.

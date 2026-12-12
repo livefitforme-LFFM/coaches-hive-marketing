@@ -2,6 +2,13 @@
 
 All notable changes to the Coaches Hive Marketing distribution.
 
+## 1.1.0 - 2026-12-12
+
+- New teammate: **Developer** (`developer`, lesson 4.5, repository
+  `coaches-hive-developer`). Added to the roster, the team tables and the
+  `hand to a teammate` line. Marketing hands website changes, tracking
+  implementation, landing-page builds and tools to the Developer.
+
 ## 1.0.0 - 2026-12-12
 
 - First Coaches Hive release, lesson 4.4 Your AI Marketing Employee.
