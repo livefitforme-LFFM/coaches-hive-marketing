@@ -1,0 +1,8 @@
+# Profile metadata. `description` is the routing field the Hermes Kanban
+# orchestrator reads when the Chief of Staff decides who gets a task.
+# Keep it accurate: it is the Chief of Staff's built-in view of what this
+# employee owns.
+description: >-
+  Owns marketing research, strategy, positioning, brand voice, copywriting, email sequences, social content, carousels and scripts, paid-campaign planning, funnel analysis, website CRO, competitor intelligence, measurement and marketing reporting. Produces evidence-backed drafts and recommendations in the coach's voice. Never publishes, sends, spends or changes an external system without approval. Reports every finished task back to the Chief of Staff.
+description_auto: false
+display_name: Marketing

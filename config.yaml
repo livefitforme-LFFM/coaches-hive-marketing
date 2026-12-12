@@ -1,0 +1,12 @@
+# Safe defaults: the coach approves memory and skill changes. No model,
+# provider, key or path is set here; connect a model with `hermes -p marketing model`.
+memory:
+  write_approval: true
+skills:
+  write_approval: true
+curator:
+  consolidate: false
+delegation:
+  subagent_auto_approve: false
+terminal:
+  home_mode: profile
