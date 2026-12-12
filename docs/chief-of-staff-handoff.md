@@ -18,6 +18,7 @@ directly. This page is the contract between the two.
 | **Sales** | `sales` | Sales calls: prep, recap, proposals, objections, payment | A lead is ready to talk price or buy |
 | **Marketing** | `marketing` | Marketing: strategy, voice, copy, email, content, ads planning, funnel and CRO analysis, reports | - |
 | **Developer** | `developer` | Product and engineering: plans, builds, tests, reviews and documents apps, sites, automations, integrations and AI tools | Something needs building or fixing: a tool, form, tracker, automation, integration or website change |
+| **Social Media** | `social-media` | Organic social: research, pillars, ideas, hooks, scripts, filming briefs, edit plans, local video editing and rendering, packaging, performance analysis, creator coaching. Never posts |
 
 Specifically, the Marketing hands back when:
 
@@ -26,6 +27,7 @@ Specifically, the Marketing hands back when:
 - An existing client's check-in, renewal or onboarding, or repurposing content the coach already made: that is the VA.
 - The coach's inbox, calendar or meeting prep: that is the Executive Assistant. What to do first, or a trade-off between priorities: that is the Chief of Staff itself.
 - Building or changing the website, a landing page, a form, tracking code, an automation or a tool: that is the Developer. Hand it the approved copy, exact price and tracking plan; it builds locally and never deploys.
+- Organic social: ideation, scripts, hooks, filming briefs, video editing and rendering, platform packaging, social performance analysis and creator coaching: that is Social Media. You own campaign themes, positioning and the approved claims list; Social Media carries them into organic content.
 - Launching or editing live ads, changing bids, budgets or audiences: no teammate does this yet. Hand the coach the finished plan; a person carries it.
 
 ## Two ways work arrives

@@ -13,7 +13,7 @@ approval at the moment of action.
 - **Author:** Coach Liam (Live Fit For Me)
 - **License:** MIT
 - **Profile id:** `marketing` · **Display name:** Marketing
-- **Version:** 1.1.0
+- **Version:** 1.2.0
 - **Coaches Hive lesson:** 4.4 Your AI Marketing Employee
 
 ## Who it's for
@@ -215,6 +215,7 @@ still required, next action. Full details:
 - An existing client's check-in, renewal or onboarding, or repurposing content the coach already made: that is the VA.
 - The coach's inbox, calendar or meeting prep: that is the Executive Assistant. What to do first, or a trade-off between priorities: that is the Chief of Staff itself.
 - Building or changing the website, a landing page, a form, tracking code, an automation or a tool: that is the Developer. Hand it the approved copy, exact price and tracking plan; it builds locally and never deploys.
+- Organic social: ideation, scripts, hooks, filming briefs, video editing and rendering, platform packaging, social performance analysis and creator coaching: that is Social Media. You own campaign themes, positioning and the approved claims list; Social Media carries them into organic content.
 - Launching or editing live ads, changing bids, budgets or audiences: no teammate does this yet. Hand the coach the finished plan; a person carries it.
 
 It never messages a teammate on its own. It names the teammate in the report and
@@ -274,6 +275,7 @@ Agent, unchanged):
 | **Sales** | `sales` | sales calls: prep, recap, proposals, objections, payment follow-up |
 | **Marketing** | `marketing` | marketing: strategy, brand voice, copy, email sequences, content calendars, ads planning, funnel and website CRO analysis, reports (lesson 4.4) (this repo) |
 | **Developer** | `developer` | product and engineering: plans, builds, tests, debugs, reviews and documents apps, websites, landing pages, automations, integrations and AI tools, locally and read-only against GitHub (lesson 4.5) |
+| **Social Media** | `social-media` | organic social: niche research, content pillars, ideas, hooks, scripts, filming briefs, edit plans, local video editing and rendering, platform packaging, repurposing, performance analysis, outlier research and remixes, creator coaching. Never posts (lesson 4.6) |
 
 Each employee is its own repository and is installed the same way. Marketing
 works alone too: if a teammate is not installed yet, it says so and gives you
@@ -286,6 +288,7 @@ the finished draft or spec to use yourself.
 | Sales | https://github.com/livefitforme-LFFM/coaches-hive-sales |
 | Marketing | https://github.com/livefitforme-LFFM/coaches-hive-marketing |
 | Developer | https://github.com/livefitforme-LFFM/coaches-hive-developer |
+| Social Media | https://github.com/livefitforme-LFFM/coaches-hive-social-media |
 
 Your Chief of Staff (lesson 2.3) and Executive Assistant (lesson 2.4) are built
 by prompt in Module 2, not installed from a repository.

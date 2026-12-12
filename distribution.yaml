@@ -1,7 +1,7 @@
 # Hermes profile distribution manifest.
 # Installed with:  hermes profile install https://github.com/livefitforme-LFFM/coaches-hive-marketing --alias
 name: marketing
-version: 1.1.0
+version: 1.2.0
 description: >-
   Coaches Hive Marketing for online coaches. Owns marketing research, strategy, positioning, brand voice, copywriting, email sequences, social content, carousels and scripts, paid-campaign planning, funnel analysis, website CRO, competitor intelligence, measurement and marketing reporting. Produces evidence-backed drafts and recommendations in the coach's voice. Never publishes, sends, spends or changes an external system without approval. Reports every finished task back to the Chief of Staff.
 hermes_requires: ">=0.20.0"

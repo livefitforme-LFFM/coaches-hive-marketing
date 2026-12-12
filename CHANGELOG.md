@@ -2,6 +2,15 @@
 
 All notable changes to the Coaches Hive Marketing distribution.
 
+## 1.2.0 - 2026-12-12
+
+- New teammate: **Social Media** (`social-media`, lesson 4.6, repository
+  `coaches-hive-social-media`). Added to the roster, the team tables and the
+  `hand to a teammate` line. Marketing hands organic social ideation, scripts,
+  hooks, filming briefs, video editing, platform packaging, social performance
+  analysis and creator coaching to Social Media, and keeps campaign themes,
+  positioning and the approved claims list.
+
 ## 1.1.0 - 2026-12-12
 
 - New teammate: **Developer** (`developer`, lesson 4.5, repository
