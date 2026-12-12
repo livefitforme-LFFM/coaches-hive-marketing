@@ -2,7 +2,7 @@
 name: brand-voice-analysis
 description: Use when voice rules must come from the owner's real writing samples — produces a voice guide with approved vocabulary, banned words and phrases, sentence rhythm, claims style, formatting habits, before/after rewrites, and a confidence note on every rule tied to sample counts.
 version: 1.0.0
-author: Coach Liam (skill by Taki Wong / TakiGPT AI Inc., MIT)
+author: Coach Liam
 license: MIT
 metadata:
   hermes:

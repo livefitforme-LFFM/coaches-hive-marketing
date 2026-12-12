@@ -2,7 +2,7 @@
 name: conversion-copywriting
 description: Use when a task needs finished conversion copy for one audience, one offer, and one action — a landing page, sales email, ad, or product page — delivered send-ready with variants where useful, the reasoning behind each major choice, and exact owner-provided prices.
 version: 1.0.0
-author: Coach Liam (skill by Taki Wong / TakiGPT AI Inc., MIT)
+author: Coach Liam
 license: MIT
 metadata:
   hermes:

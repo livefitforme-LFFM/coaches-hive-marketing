@@ -2,7 +2,7 @@
 name: marketing-intake-and-routing
 description: Use first on any marketing task to validate the brief, find or build business context, and route to the smallest set of skills; owns owner onboarding — one question at a time, consent-gated research, resumable — and returns a routing decision or one precise question.
 version: 1.0.0
-author: Coach Liam (skill by Taki Wong / TakiGPT AI Inc., MIT)
+author: Coach Liam
 license: MIT
 metadata:
   hermes:

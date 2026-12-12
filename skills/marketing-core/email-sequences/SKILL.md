@@ -2,7 +2,7 @@
 name: email-sequences
 description: Use when a task needs a complete email sequence — every email written in full with subject, preheader, body, and CTA, plus triggers, timing, segmentation rules, exit rules, a tracking plan, and compliance checkpoints. This skill drafts and documents only; it never loads emails into an ESP and never sends.
 version: 1.0.0
-author: Coach Liam (skill by Taki Wong / TakiGPT AI Inc., MIT)
+author: Coach Liam
 license: MIT
 metadata:
   hermes:

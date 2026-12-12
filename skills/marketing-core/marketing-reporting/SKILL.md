@@ -2,7 +2,7 @@
 name: marketing-reporting
 description: Use when the owner needs a marketing report for a stated time window — every data source and window named, missing data preserved as Unavailable rather than zeroed, changes explained without claiming causation, decisions identified, and next operating actions proposed.
 version: 1.0.0
-author: Coach Liam (skill by Taki Wong / TakiGPT AI Inc., MIT)
+author: Coach Liam
 license: MIT
 metadata:
   hermes:

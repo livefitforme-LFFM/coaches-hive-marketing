@@ -2,7 +2,7 @@
 name: measurement-and-experimentation
 description: Use when a marketing change needs a measurable test — produces an experiment design with an event tracking spec, baseline, hypothesis, primary and guardrail measures, sample constraints, a decision rule set before launch, and a learning record format.
 version: 1.0.0
-author: Coach Liam (skill by Taki Wong / TakiGPT AI Inc., MIT)
+author: Coach Liam
 license: MIT
 metadata:
   hermes:

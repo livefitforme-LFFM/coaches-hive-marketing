@@ -2,7 +2,7 @@
 name: website-cro-analysis
 description: Use when a page or site needs a conversion audit — observed issues backed by page evidence and screenshot references, kept separate from test hypotheses, and prioritized by expected effect and effort, with no conversion increase ever promised.
 version: 1.0.0
-author: Coach Liam (skill by Taki Wong / TakiGPT AI Inc., MIT)
+author: Coach Liam
 license: MIT
 metadata:
   hermes:

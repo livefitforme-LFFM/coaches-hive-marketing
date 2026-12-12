@@ -2,7 +2,7 @@
 name: social-carousel-creation
 description: Use when the task is to create a social media carousel. Produces slide-by-slide copy from hook to payoff, visual direction and alt text for every slide, a caption, a CTA, and platform checks verified against the platform's official documentation.
 version: 1.0.0
-author: Coach Liam (skill by Taki Wong / TakiGPT AI Inc., MIT)
+author: Coach Liam
 license: MIT
 metadata:
   hermes:

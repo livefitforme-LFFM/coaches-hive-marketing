@@ -2,7 +2,7 @@
 name: social-script-creation
 description: Use when the task is to write a short-form video script. Produces multiple hook options, a spoken script written for the ear, visual beats, on-screen text, shot notes, timing, a CTA, and a final read-through check.
 version: 1.0.0
-author: Coach Liam (skill by Taki Wong / TakiGPT AI Inc., MIT)
+author: Coach Liam
 license: MIT
 metadata:
   hermes:

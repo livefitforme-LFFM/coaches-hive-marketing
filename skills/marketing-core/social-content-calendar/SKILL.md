@@ -2,7 +2,7 @@
 name: social-content-calendar
 description: Use when a task needs a social content calendar with a publish-ready brief per slot — channel, date, format, hook, audience, goal, CTA, asset needs, owner, status, and measurement for every entry — so each slot can be produced without a second planning pass.
 version: 1.0.0
-author: Coach Liam (skill by Taki Wong / TakiGPT AI Inc., MIT)
+author: Coach Liam
 license: MIT
 metadata:
   hermes:

@@ -5,14 +5,12 @@ A ready-made **AI Marketing Employee** for online coaches, built for
 on the Coaches Hive AI team, and it reports to your **Chief of Staff**: the
 main Hermes agent you built in Module 2 of the Coaches Hive.
 
-It is the Coaches Hive edition of the open-source
-[Hermes Marketing Agent](https://github.com/takiw3/hermes-marketing-agent) by Taki Wong (MIT): the same 17 marketing
-skills, the same evidence and approval rules, wired into your team. It reads
-your second brain, writes in your voice, and never publishes, sends, spends or
-changes an external system without your explicit approval at the moment of
-action.
+It runs 17 marketing skills with strict evidence and approval rules, wired
+into your team. It reads your second brain, writes in your voice, and never
+publishes, sends, spends or changes an external system without your explicit
+approval at the moment of action.
 
-- **Author:** Coach Liam (Live Fit For Me). Marketing skills by Taki Wong / TakiGPT AI Inc.
+- **Author:** Coach Liam (Live Fit For Me)
 - **License:** MIT
 - **Profile id:** `marketing` · **Display name:** Marketing
 - **Version:** 1.0.0
@@ -366,10 +364,8 @@ Chief of Staff can route to it), `config.yaml` (safe defaults), `skills/`
 (one folder per skill), `templates/` and `docs/`. See
 [docs/new-employee-checklist.md](docs/new-employee-checklist.md).
 
-## Credits and license
+## License
 
-MIT. Marketing skills, templates, evals and validation tooling by Taki Wong /
-TakiGPT AI Inc. ([hermes-marketing-agent](https://github.com/takiw3/hermes-marketing-agent)). Coaches Hive
-adaptation by Coach Liam. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
 
 Join the Coaches Hive: https://www.skool.com/coacheshive/about

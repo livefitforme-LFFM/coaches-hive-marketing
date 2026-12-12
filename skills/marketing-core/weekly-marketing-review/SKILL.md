@@ -2,7 +2,7 @@
 name: weekly-marketing-review
 description: Use when the owner asks for their weekly marketing review — a manual, owner-initiated look at current work, results, blocked items, running experiments, and the decisions only the owner can make. This skill never schedules itself; recurring runs exist only when the owner deliberately sets them up in Hermes.
 version: 1.0.0
-author: Coach Liam (skill by Taki Wong / TakiGPT AI Inc., MIT)
+author: Coach Liam
 license: MIT
 metadata:
   hermes:

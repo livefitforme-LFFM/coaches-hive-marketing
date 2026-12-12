@@ -2,7 +2,7 @@
 name: marketing-strategy
 description: Use when the owner needs a prioritized marketing plan — turns goals, economics, audience, offer, constraints, and evidence into objectives with source metrics and a time window, reasoned strategy choices, initiatives ranked by impact, confidence, and effort, resourcing, risks, and named exclusions.
 version: 1.0.0
-author: Coach Liam (skill by Taki Wong / TakiGPT AI Inc., MIT)
+author: Coach Liam
 license: MIT
 metadata:
   hermes:

@@ -2,7 +2,7 @@
 name: competitor-intelligence
 description: Use when the owner needs a factual profile of a competitor — offers, pricing, positioning, channels, and proof — built only from lawful public sources, with every fact cited by direct URL and access date, and facts kept strictly separate from interpretation.
 version: 1.0.0
-author: Coach Liam (skill by Taki Wong / TakiGPT AI Inc., MIT)
+author: Coach Liam
 license: MIT
 metadata:
   hermes:

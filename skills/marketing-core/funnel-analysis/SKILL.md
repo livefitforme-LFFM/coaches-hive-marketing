@@ -2,7 +2,7 @@
 name: funnel-analysis
 description: Use when the task is to analyze a marketing or sales funnel. Produces a stage map with one named source metric per stage, drop-off math between stages, tracking gaps, labeled friction hypotheses, and a prioritized experiment list.
 version: 1.0.0
-author: Coach Liam (skill by Taki Wong / TakiGPT AI Inc., MIT)
+author: Coach Liam
 license: MIT
 metadata:
   hermes:

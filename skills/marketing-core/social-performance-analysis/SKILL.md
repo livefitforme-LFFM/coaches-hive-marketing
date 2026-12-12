@@ -2,7 +2,7 @@
 name: social-performance-analysis
 description: Use when a task needs social performance analyzed from real exported or provided data — named source, date range, and coverage, missing data marked Unavailable, patterns with the numbers behind them, hypotheses labeled as hypotheses, and next tests. Correlation is never presented as causation.
 version: 1.0.0
-author: Coach Liam (skill by Taki Wong / TakiGPT AI Inc., MIT)
+author: Coach Liam
 license: MIT
 metadata:
   hermes:

@@ -2,7 +2,7 @@
 name: paid-ad-campaigns
 description: Use when the task is to plan a paid advertising campaign. Produces strategy, labeled targeting assumptions, a creative matrix, ad copy, step-by-step budget math, tracking requirements, test design, stop conditions, and approval gates, and never launches campaigns or changes spend, bids, audiences, or budgets.
 version: 1.0.0
-author: Coach Liam (skill by Taki Wong / TakiGPT AI Inc., MIT)
+author: Coach Liam
 license: MIT
 metadata:
   hermes:

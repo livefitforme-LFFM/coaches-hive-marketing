@@ -28,7 +28,7 @@ REPO = Path(__file__).resolve().parent.parent
 
 PROFILE_ID = "marketing"
 LICENSE_ID = "MIT"
-COPYRIGHT_LINE = "Copyright (c) 2026 TakiGPT AI Inc."
+COPYRIGHT_LINE = "Copyright (c) 2026 Coach Liam, Live Fit For Me"
 GITHUB_SLUG = "livefitforme-LFFM/coaches-hive-marketing"
 HERMES_REQUIRES = ">=0.20.0"
 # Split so this file never matches its own containment scan.

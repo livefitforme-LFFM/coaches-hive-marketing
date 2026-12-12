@@ -2,7 +2,7 @@
 name: customer-and-offer-research
 description: Use when buyer pains, objections, triggers, or customer language need real evidence — separates direct evidence from hypotheses and produces pains, desired results, objections, buying triggers, a verbatim language bank with sources, and research gaps with how to close each one.
 version: 1.0.0
-author: Coach Liam (skill by Taki Wong / TakiGPT AI Inc., MIT)
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
